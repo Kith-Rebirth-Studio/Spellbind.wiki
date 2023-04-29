@@ -17,4 +17,4 @@ Dev: Kelvin
 
 Design: Kelvin
 
-Art:
+Art: Kelvin

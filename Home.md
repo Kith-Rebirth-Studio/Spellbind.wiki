@@ -1,1 +1,1 @@
-Welcome to the Spellbind wiki!
+# Welcome to the Spellbind wiki! 

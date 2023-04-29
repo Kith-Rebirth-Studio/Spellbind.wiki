@@ -5,7 +5,8 @@ Welcome to the Spellbind wiki!
 
 ## Overview
 
-Genre: RPG / Turn-based / Rogue-like / Puzzles\n
+Genre: RPG / Turn-based / Rogue-like / Puzzles
+
 Platforms & system requirements:  Windows
 
 ## Theme and setting
@@ -13,5 +14,7 @@ Spellbind will be set in a fictional settings which is similar to the Ancient Gr
 
 ## Our team
 Dev: Kelvin
+
 Design: Kelvin
+
 Art:
